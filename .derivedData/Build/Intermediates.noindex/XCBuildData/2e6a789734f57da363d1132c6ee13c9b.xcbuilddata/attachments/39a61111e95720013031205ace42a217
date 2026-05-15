@@ -1,0 +1,129 @@
+{
+  "" : {
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylens-primary.dia",
+    "emit-module-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylens-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylens-primary-emit-module.dia",
+    "pch" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylens-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylens-primary.swiftdeps"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/CashFlowInputView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/CashFlowInputView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/ContentView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/DashboardView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DashboardView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/DesignSystem.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/DesignSystem~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/HistoryTrendsView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/HistoryTrendsView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/LiquidityLensState.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/LiquidityLensState~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/MainTabView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/MainTabView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/RecommendationsInsightsView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RecommendationsInsightsView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/RunwayMeterView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/RunwayMeterView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/ScenarioSimulationView.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/ScenarioSimulationView~partial.swiftmodule"
+  },
+  "/Users/omarverdin/Desktop/liquiditylens copy/liquiditylens/liquiditylensApp.swift" : {
+    "const-values" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp.swiftconstvalues",
+    "dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp.d",
+    "diagnostics" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp.dia",
+    "index-unit-output-path" : "/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp.o",
+    "llvm-bc" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp.bc",
+    "object" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp.o",
+    "swift-dependencies" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp.swiftdeps",
+    "swiftmodule" : "/Users/omarverdin/Desktop/liquiditylens copy/.derivedData/Build/Intermediates.noindex/liquiditylens.build/Debug-iphoneos/liquiditylens.build/Objects-normal/arm64/liquiditylensApp~partial.swiftmodule"
+  }
+}
